@@ -2,18 +2,24 @@
 
 [View interactive Economy & Trade Goods](https://lexovian.github.io/Currents-of-Trade/#Economy)
 
-## Port Exchange (`currents_of_trade:port_exchange`)
-Crafted with Gold Ingots, Book, Planks, Barrel, and a Doubloon (and found naturally in every Village Wharf market). Automatically links to the nearest **Anchor Point** within 16 blocks, opening a **3-Tab Maritime Exchange**:
+## Market Stalls (Daily Rotating Trade Pools)
+Commodity trading is split across **3 specialized Market Stalls**, each linking to the nearest **Anchor Point** within 16 blocks:
+* **Spice & Provisions Stall (`currents_of_trade:spice_stall`):** 17 goods — spices, teas, aromatics, resins, and provision crates (`Fish`, `Salt`, `Spice`, `Cocoa`, `Sugar`).
+* **Textile & Luxury Stall (`currents_of_trade:luxury_stall`):** 10 goods — silks, velvets, dyes, pelts, porcelain, Venetian glass, and `Wool Bale`.
+* **Relics & Curios Stall (`currents_of_trade:relic_stall`):** 12 goods — fossils, carvings, gems, Damascus steel, and royal ocean relics.
 
-1. **Buy Exports:** Buy regional commodities & crates unlocked by Harbor Level (Lv.1–5). Each item has a **Daily Export Stock** (`4 + 2 × Harbor Level`, `+4` with Guild Depot) that refreshes each Minecraft day. Purchased items are stamped with their origin port coordinates.
-2. **Sell Cargo:** Lists every trade good & crate in your inventory with live price breakdowns (`Sell` or `Sell All Cargo`):
-   * **Dynamic Supply & Demand:** Flooding one harbor lowers prices down to **-30%**; unserved goods rise up to **+25%** shortage bonus (recovers daily).
-   * **Long-Haul Distance Bonus:** Goods sold far from their origin port earn **+10% (500m+)**, **+20% (1500m+)**, or **+30% (3000m+)**.
-   * **Balanced Profit/Loss Guardrails:** Modifiers stack additively (clamped `[-30%, +75%]`). High-demand regions always guarantee **`1.15x – 2.60x`** of buy cost; neutral regions pay **`0.85x – 1.55x`**; home export regions pay **`0.70x – 0.85x`**.
-3. **Treasury & Insurance:**
-   * **Harbor Treasury:** Deposit/withdraw Doubloons (`+1/+16/All`, `-1/-16/-64`). Exchange purchases automatically fall back to Treasury funds if your pockets run short.
-   * **Daily Port Tariffs:** Harbors passively accrue customs revenue every Minecraft day (`4 × Level` Dbl/day, boosted by Free Port/Guild Depot) collectible into the Treasury.
-   * **Voyage Cargo Insurance:** Pay **12 Doubloons** for 2 Minecraft days of coverage. If hostile Corsairs sink your vessel, **60%** of lost cargo value (`24 – 120 Dbl`) is refunded into your home Harbor Treasury.
+Each stall rolls a fresh daily board at dawn:
+1. **Today's Stock (Buy):** 3–5 rotating regional exports unlocked by Harbor Level (Lv.1–5), each with a **Daily Export Stock** (`4 + 2 × Level`, `+4` with Guild Depot). Purchased goods are stamped with origin coordinates for Long-Haul bonuses.
+2. **Wanted & Sell:** 4 rotating high-demand foreign requests (**#1 is the `★ Daily Spotlight` paying +15%**), plus clearance selling for any other goods in your inventory matching that stall's category.
+   * **Dynamic Supply & Demand:** `-30%` (saturated) to `+25%` (shortage), recovering each day.
+   * **Long-Haul Distance Bonus:** `+10%` (500m+), `+20%` (1500m+), `+30%` (3000m+).
+   * **Balanced Guardrails:** Modifiers stack additively (clamped `[-30%, +75%]`). High-demand regions guarantee `1.15x – 2.60x` of buy cost; neutral `0.85x – 1.55x`; home export `0.70x – 0.85x`.
+
+## Port Exchange — Customs & Treasury (`currents_of_trade:port_exchange`)
+Dedicated Harbor finance counter linking to the nearest Anchor Point:
+* **Harbor Treasury:** Deposit/withdraw Doubloons (`+1/+16/All`, `-1/-16/-64`). Market Stall purchases automatically fall back to Treasury funds when needed.
+* **Daily Port Tariffs:** Harbors accrue passive customs revenue every Minecraft day (`4 × Level` Dbl/day, boosted by Free Port/Guild Depot) collectible into the Treasury.
+* **Voyage Cargo Insurance:** Pay **12 Doubloons** for 2 Minecraft days of coverage. If hostile Corsairs sink your ship, **60%** of lost cargo value (`24 – 120 Dbl`) is refunded into your home Harbor Treasury.
 
 ## 4 Climate Trade Regions
 | Region | Biomes | Local Exports | High Demand |

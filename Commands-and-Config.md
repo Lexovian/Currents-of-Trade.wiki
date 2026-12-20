@@ -23,7 +23,7 @@
 | `[worldgen]` | `wanderingSailorSpawnChance` | `0.35` | `0.0 – 1.0` |
 | `[worldgen]` | `villageDockSpawnWeight` | `5` | `0 – 1000` |
 | `[worldgen]` | `enableCorsairRaids` | `true` | `true / false` |
-| `[worldgen]` | `corsairSpawnInterval` | `14400` | `1200 – 72000` |
+| `[worldgen]` | `corsairSpawnInterval` | `6000` | `1200 – 72000` |
 | `[worldgen]` | `enableAutoConvoys` | `true` | `true / false` |
 | `[consumables]` | `spiceSackDurationTicks` | `240` | `20 – 6000` |
 | `[consumables]` | `amberVialRegenDurationTicks` | `300` | `20 – 6000` |

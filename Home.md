@@ -13,7 +13,7 @@
 | :--- | :--- |
 | [[Ships]] | 5 vessels (Sloop, Trade Ship, Cargo Ship, Brig, Galleon), hull HP, broadside cannons, sail dyeing |
 | [[Harbors and Convoys]] | Anchor Points (Lv.1–5), 3 Specializations, procedural 2–3 word port names, Auto-Convoys |
-| [[Port Exchange and Economy]] | Port Exchange 3-tab trading counter, dynamic Supply & Demand, Daily Stock, Long-Haul Distance Bonus, Harbor Treasury, Daily Tariffs, Voyage Insurance |
+| [[Port Exchange and Economy]] | 3 Specialized Market Stalls (daily rotating pools + ★ Spotlight), Port Exchange Customs & Treasury counter, Supply/Demand, Long-Haul Bonus, Daily Tariffs, Voyage Insurance |
 | [[Corsairs and Combat]] | 3 hostile Corsair tiers (Sloop, Brig, Galleon), naval cannons, boarding, Cargo Heat |
 | [[Ship Upgrades]] | Copper Hull Plating, Swivel Harpoon, Trawl Net, Ship Repair Kit, Deck Lanterns, Figureheads |
 | [[Blocks and Crates]] | Harbor blocks (including Port Exchange) and 6 bulk Cargo Crates & Bales |
