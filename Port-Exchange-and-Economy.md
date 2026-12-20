@@ -9,8 +9,8 @@ Commodity trading is split across **3 specialized Market Stalls**, each linking 
 * **Relics & Curios Stall (`currents_of_trade:relic_stall`):** 12 goods — fossils, carvings, gems, Damascus steel, and royal ocean relics.
 
 Each stall rolls a fresh daily board at dawn:
-1. **Today's Stock (Buy):** 3–5 rotating regional exports unlocked by Harbor Level (Lv.1–5), each with a **Daily Export Stock** (`4 + 2 × Level`, `+4` with Guild Depot). Purchased goods are stamped with origin coordinates for Long-Haul bonuses.
-2. **Wanted & Sell:** 4 rotating high-demand foreign requests (**#1 is the `★ Daily Spotlight` paying +15%**), plus clearance selling for any other goods in your inventory matching that stall's category.
+1. **Today's Stock (Buy):** **5–9 rotating goods** scaling with Harbor Level (Lv.1: 5, Lv.2: 6, Lv.3: 7, Lv.4: 8, Lv.5: 9 — prioritizing local exports at base price, followed by neutral transit stock and rare imported lots), each with a **Daily Export Stock** (`4 + 2 × Level`, `+4` with Guild Depot). Purchased goods are stamped with origin coordinates for Long-Haul bonuses (and same-port return protection).
+2. **Wanted & Sell:** **5 rotating high-demand foreign requests** (**#1 is the `★ Daily Spotlight` paying +15%**), plus clearance selling for any other goods in your inventory matching that stall's category.
    * **Dynamic Supply & Demand:** `-30%` (saturated) to `+25%` (shortage), recovering each day.
    * **Long-Haul Distance Bonus:** `+10%` (500m+), `+20%` (1500m+), `+30%` (3000m+).
    * **Balanced Guardrails:** Modifiers stack additively (clamped `[-30%, +75%]`). High-demand regions guarantee `1.15x – 2.60x` of buy cost; neutral `0.85x – 1.55x`; home export `0.70x – 0.85x`.
