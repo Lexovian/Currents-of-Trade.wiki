@@ -6,7 +6,7 @@
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
 | **Sloop** | 120 (240) | 3 | 18 slots | 1 / side | Standard | Single | No |
 | **Trade Ship** | 180 (360) | 4 | 54 slots | None | Fast | Single | Yes |
-| **Cargo Ship** | 240 (480) | 2 | 54 slots | None | Slow (Heavy) | Single | Yes |
+| **Cargo Ship** | 240 (480) | 4 | 54 slots | None | Slow (Heavy) | Single | Yes |
 | **Brig** | 260 (520) | 5 | 27 slots | 3 / side | Fastest (+12%) | Twin Rapid | No |
 | **Galleon** | 420 (840) | 7 | 54 slots | 4 / side | Standard | Twin Heavy | No |
 
