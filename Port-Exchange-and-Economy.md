@@ -1,4 +1,4 @@
-# Port Exchange and Economy
+# Market Stalls, Customs & Economy
 
 [View interactive Economy & Trade Goods](https://lexovian.github.io/Currents-of-Trade/#Economy)
 
@@ -15,7 +15,7 @@ Each stall rolls a fresh daily board at dawn:
    * **Long-Haul Distance Bonus:** `+10%` (500m+), `+20%` (1500m+), `+30%` (3000m+).
    * **Balanced Guardrails:** Modifiers stack additively (clamped `[-30%, +75%]`). High-demand regions guarantee `1.15x – 2.60x` of buy cost; neutral `0.85x – 1.55x`; home export `0.70x – 0.85x`.
 
-## Port Exchange — Customs & Treasury (`currents_of_trade:port_exchange`)
+## Harbor Customs House (`currents_of_trade:port_exchange`)
 Dedicated Harbor finance counter linking to the nearest Anchor Point:
 * **Harbor Treasury:** Deposit/withdraw Doubloons (`+1/+16/All`, `-1/-16/-64`). Market Stall purchases automatically fall back to Treasury funds when needed.
 * **Daily Port Tariffs:** Harbors accrue passive customs revenue every Minecraft day (`4 × Level` Dbl/day, boosted by Free Port/Guild Depot) collectible into the Treasury.

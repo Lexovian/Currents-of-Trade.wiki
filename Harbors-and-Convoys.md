@@ -14,8 +14,8 @@ Placing an **Anchor Point** next to at least 40 water blocks registers a Harbor.
 | **Level 5 — Royal Dockyard** | 64 Doubloons + 1 Heart of the Sea + 8 Prismarine Shards | 10s cooldown, 54 cargo slots, 32 trade offers, 14 daily stock/good, unlocks Lv.5 luxury exotics |
 
 ## Harbor Specializations (Lv.3+)
-* **Free Port:** +20% Port Exchange payouts, +25% Bounty/Charter payouts, -25% shipping fees, +35% daily Port Tariffs.
-* **Guild Depot:** 2 Daily Urgent Bounties, +9 cargo slots, +4 daily Port Exchange export stock, +20% daily Port Tariffs.
+* **Free Port:** +20% Market Stall payouts, +25% Bounty/Charter payouts, -25% shipping fees, +35% daily Port Tariffs.
+* **Guild Depot:** 2 Daily Urgent Bounties, +9 cargo slots, +4 daily Market Stall export stock, +20% daily Port Tariffs.
 * **Royal Drydock:** +20% outbound ship speed, reinforced hulls, -50% port cooldowns, passive dockside hull repair.
 
 ## Automated Convoys

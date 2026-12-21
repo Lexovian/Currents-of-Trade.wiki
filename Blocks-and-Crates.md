@@ -5,7 +5,7 @@
 | Block | Category | Notes |
 | :--- | :--- | :--- |
 | **Anchor Point** | Harbor Block | `currents_of_trade:anchor_point` |
-| **Port Exchange** | Harbor Block | `currents_of_trade:port_exchange` |
+| **Harbor Customs House** | Harbor Block | `currents_of_trade:port_exchange` |
 | **Spice & Provisions Stall** | Market Stall | `currents_of_trade:spice_stall` |
 | **Textile & Luxury Stall** | Market Stall | `currents_of_trade:luxury_stall` |
 | **Relics & Curios Stall** | Market Stall | `currents_of_trade:relic_stall` |
