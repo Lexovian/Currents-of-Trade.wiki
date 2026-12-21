@@ -11,4 +11,4 @@ Hostile Corsair vessels patrol open oceans periodically (default 5-minute cooldo
 | **Corsair Dreadnought Galleon** | 420 (840 Copper) | 1 Armored Vindicator Admiral + 1 Vindicator + 5 Pillagers (full 7/7) | 3 / side (11.5 dmg, 4.25s) + Flaming Arrows | 19–31m heavy broadsides + boarding | 28–44 Dbl, 3 Exotics, 10–16 Cannonballs, 1 Guild Strongbox, 2 Repair Kits, +100 Rep |
 
 ## Firing Player Cannons
-Stand aboard a **Sloop** (1 barrel/side), **Brig** (3), or **Galleon** (4), look port (left) or starboard (right), and right-click with **Naval Cannonballs**. Consumes 1 cannonball per barrel fired (0 in Creative). Cannonballs do not grief blocks.
+Stand aboard a **Sloop** (1 barrel/side), **Brig** (3), or **Galleon** (4), aim within a generous **±48° broadside arc** toward your target, and right-click with **Naval Cannonballs**. Consumes 1 cannonball per barrel fired (0 in Creative), deals 2.5× damage to Corsair ships, and never griefs blocks.

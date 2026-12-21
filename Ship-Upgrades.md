@@ -7,7 +7,7 @@ Right-click any player-owned ship with an upgrade item to install it. Use a **Ca
 | Item | Upgrade | Effect |
 | :--- | :--- | :--- |
 | **Block of Copper** | Copper Hull Plating | Doubles effective hull HP (2x) |
-| **Swivel Harpoon** | Bow Harpoon | Single (Sloop/Trade/Cargo), Twin Rapid (Brig), Twin Heavy (Galleon) |
+| **Swivel Harpoon** | Bow Harpoon | Single — 3.4s cadence (Sloop/Trade/Cargo), Twin Rapid — 2.7s / 16m (Brig), Twin Heavy — 2.2s / 18m (Galleon) |
 | **Trawl Net** | Ocean Trawling | Passively catches fish, kelp, shells & ocean loot while sailing |
 | **Ship Repair Kit** | Hull Repair | Instantly restores hull integrity |
 | **Lantern / Soul Lantern** | Deck Lanterns | Illuminates bow and stern at sea |

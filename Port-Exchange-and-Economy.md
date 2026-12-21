@@ -18,8 +18,8 @@ Each stall rolls a fresh daily board at dawn:
 ## Harbor Customs House (`currents_of_trade:port_exchange`)
 Dedicated Harbor finance counter linking to the nearest Anchor Point:
 * **Harbor Treasury:** Deposit/withdraw Doubloons (`+1/+16/All`, `-1/-16/-64`). Market Stall purchases automatically fall back to Treasury funds when needed.
-* **Daily Port Tariffs:** Harbors accrue passive customs revenue every Minecraft day (`4 × Level` Dbl/day, boosted by Free Port/Guild Depot) collectible into the Treasury.
-* **Voyage Cargo Insurance:** Pay **12 Doubloons** for 2 Minecraft days of coverage. If hostile Corsairs sink your ship, **60%** of lost cargo value (`24 – 120 Dbl`) is refunded into your home Harbor Treasury.
+* **Daily Port Tariffs:** Valid harbors (linked to a valid Anchor Point) accrue passive customs revenue every Minecraft day (`4 × Level` Dbl/day, boosted by Free Port/Guild Depot) collectible into the Treasury. Breaking an Anchor Point or standalone Customs House safely drops all stored Treasury Doubloons.
+* **Voyage Cargo Insurance:** Pay **12 Doubloons** for 40 minutes (2 in-game days of monotonic `gameTime` — unaffected by sleeping) of coverage. If hostile Corsairs sink your ship, **60%** of lost cargo value (`24 – 120 Dbl`) is refunded into your home Harbor Treasury (or directly to your inventory if the harbor was removed).
 
 ## 4 Climate Trade Regions
 | Region | Biomes | Local Exports | High Demand |
