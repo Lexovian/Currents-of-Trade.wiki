@@ -21,7 +21,7 @@
 | `[vessels]` | `cargoBoatSpeed` | `0.9` | `0.1 – 5.0` |
 | `[worldgen]` | `wanderingSailorCheckInterval` | `8400` | `600 – 72000` |
 | `[worldgen]` | `wanderingSailorSpawnChance` | `0.35` | `0.0 – 1.0` |
-| `[worldgen]` | `villageDockSpawnWeight` | `5` | `0 – 1000` |
+| `[worldgen]` | `villageDockSpawnWeight` | `10` | `0 – 1000` |
 | `[worldgen]` | `enableCorsairRaids` | `true` | `true / false` |
 | `[worldgen]` | `corsairSpawnInterval` | `6000` | `1200 – 72000` |
 | `[worldgen]` | `enableAutoConvoys` | `true` | `true / false` |
