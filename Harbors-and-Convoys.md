@@ -27,4 +27,4 @@ From any valid Anchor Point's **Travel** screen, insert a bound **Nautical Chart
 * **Brig (5 seats):** `1.25×` fare, `1.15×` fast-travel speed (`~41 b/s`, fastest express charter).
 * **Galleon (7 seats):** `1.50×` fare, `0.90×` fast-travel speed (`~32 b/s`, grand group flagship).
 
-When chartered, the ship spawns at the dock and teleports the Captain directly aboard in **boarding-hold mode** so friends can right-click the hull to hop into open seats. Press **`SPACE`** whenever everyone is aboard to set sail! All passengers are safely landed together at the destination harbor.
+When chartered, the ship spawns at the dock and teleports the Captain directly aboard in **boarding-hold mode** so friends can right-click the hull to hop into open seats. Press **`SPACE`** whenever everyone is aboard to set sail, or dismount (**`SHIFT`**) before departure to cancel, receive a full Doubloon refund, and return to the Anchor Point! All passengers are safely landed together at the destination harbor.
